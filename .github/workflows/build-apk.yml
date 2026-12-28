@@ -47,18 +47,18 @@ jobs:
         toolchain: ${{ env.RUST_TOOLCHAIN }}
         targets: aarch64-linux-android
 
-    - name: Build Rust core for arm64-v8a via NDK toolchain
+    - name: Download & Install prebuilt cargo-ndk
       run: |
-        export ANDROID_NDK_HOME="${ANDROID_SDK_ROOT}/ndk/26.1.10909125"
-        export TOOLCHAIN="${ANDROID_NDK_HOME}/toolchains/llvm/prebuilt/linux-x86_64"
-        export TARGET_PREFIX="${TOOLCHAIN}/bin/aarch64-linux-android26-"
+        curl -L https://github.com/cargo-bins/cargo-ndk/releases/download/v3.5.0/cargo-ndk-v3.5.0-x86_64-unknown-linux-gnu.tar.gz -o cargo-ndk.tar.gz
+        tar -xzf cargo-ndk.tar.gz
+        chmod +x cargo-ndk
+        sudo mv cargo-ndk /usr/local/bin/cargo-ndk
 
-        echo "CC_aarch64_linux_android=${TARGET_PREFIX}clang" >> $GITHUB_ENV
-        echo "AR_aarch64_linux_android=${TARGET_PREFIX}ar" >> $GITHUB_ENV
-        echo "CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER=${TARGET_PREFIX}clang" >> $GITHUB_ENV
-
+    - name: Build Rust core for arm64-v8a via cargo-ndk
+      run: |
         cd rust-core
-        cargo build --release --target aarch64-linux-android
+        export ANDROID_NDK_HOME="${ANDROID_SDK_ROOT}/ndk/26.1.10909125"
+        cargo-ndk --target aarch64-linux-android --platform 26 build --release
 
         mkdir -p ../android-app/app/src/main/jniLibs/arm64-v8a
         cp target/aarch64-linux-android/release/librust_archive_core.so ../android-app/app/src/main/jniLibs/arm64-v8a/
