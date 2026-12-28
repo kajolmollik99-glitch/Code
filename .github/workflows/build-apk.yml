@@ -65,8 +65,10 @@ jobs:
         cd "$CLANG_BIN"
         ln -sf aarch64-linux-android26-clang aarch64-linux-android-clang
         ln -sf aarch64-linux-android26-clang++ aarch64-linux-android-clang++
+        ln -sf llvm-ar aarch64-linux-android-ar
         cd -
 
+        export PATH="$CLANG_BIN:$PATH"
         echo "$CLANG_BIN" >> $GITHUB_PATH
 
         cd rust-core
