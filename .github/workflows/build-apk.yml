@@ -52,39 +52,19 @@ jobs:
         toolchain: ${{ env.RUST_TOOLCHAIN }}
         targets: aarch64-linux-android
 
-    - name: Build Rust core for arm64-v8a via NDK Clang
+    - name: Install cargo-ndk
       run: |
-        echo "Listing root directory:"
-        ls -F /
-        echo "Listing SDK root (if exists):"
-        ls -F $ANDROID_HOME || echo "ANDROID_HOME not set or empty"
-        echo "Listing NDK directory (if exists):"
-        ls -F $ANDROID_HOME/ndk || echo "NDK dir not found"
-        
-        NDK_DIR=$(find $ANDROID_HOME -name "26.1.10909125" | head -n 1)
-        echo "NDK found at: ${NDK_DIR}"
+        cargo install cargo-ndk --locked
+
+    - name: Build Rust core for arm64-v8a via cargo-ndk
+      run: |
+        # Use a more robust way to find the NDK
+        NDK_DIR=$(find ${ANDROID_HOME} -name "26.1.10909125" | head -n 1)
         export ANDROID_NDK_HOME="${NDK_DIR}"
-        export CLANG_BIN="${ANDROID_NDK_HOME}/toolchains/llvm/prebuilt/linux-x86_64/bin"
-
-        # Verify binary existence
-        ls -l "${CLANG_BIN}/aarch64-linux-android26-clang" || echo "Clang binary not found!"
-
-        export CC_aarch64_linux_android="${CLANG_BIN}/aarch64-linux-android26-clang"
-        export AR_aarch64_linux_android="${CLANG_BIN}/llvm-ar"
-        export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="${CLANG_BIN}/aarch64-linux-android26-clang"
-
-        # Create un-versioned symlinks for cc-rs compatibility (zstd-sys)
-        cd "$CLANG_BIN"
-        ln -sf aarch64-linux-android26-clang aarch64-linux-android-clang
-        ln -sf aarch64-linux-android26-clang++ aarch64-linux-android-clang++
-        ln -sf llvm-ar aarch64-linux-android-ar
-        cd -
-
-        export PATH="$CLANG_BIN:$PATH"
-        echo "$CLANG_BIN" >> $GITHUB_PATH
-
+        echo "Using NDK at: ${ANDROID_NDK_HOME}"
+        
         cd rust-core
-        cargo build --release --target aarch64-linux-android
+        cargo ndk --target aarch64-linux-android --platform 26 build --release
 
         mkdir -p ../android-app/app/src/main/jniLibs/arm64-v8a
         find target -name "librust_archive_core.so" -exec cp {} ../android-app/app/src/main/jniLibs/arm64-v8a/ \;
