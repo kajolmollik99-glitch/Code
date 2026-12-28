@@ -27,10 +27,15 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
 
-    - name: Install Android SDK & NDK
+    - name: Install Android SDK & NDK & Build Essentials
       uses: android-actions/setup-android@v3
       with:
         packages: 'platforms;android-35 build-tools;35.0.0 platform-tools ndk;26.1.10909125'
+
+    - name: Install System Dependencies
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y pkg-config libssl-dev
 
     - name: Install Gradle
       run: |
@@ -47,21 +52,16 @@ jobs:
         toolchain: ${{ env.RUST_TOOLCHAIN }}
         targets: aarch64-linux-android
 
-    - name: Build Rust core for arm64-v8a via NDK Toolchain with symlinks
+    - name: Install cargo-ndk & uniffi-bindgen via cargo install
       run: |
-        export ANDROID_NDK_HOME="${ANDROID_SDK_ROOT}/ndk/26.1.10909125"
-        export CLANG_BIN="${ANDROID_NDK_HOME}/toolchains/llvm/prebuilt/linux-x86_64/bin"
-        
-        # Create un-versioned symlinks for cc-rs compatibility (zstd-sys)
-        cd "$CLANG_BIN"
-        ln -sf aarch64-linux-android26-clang aarch64-linux-android-clang
-        ln -sf aarch64-linux-android26-clang++ aarch64-linux-android-clang++
-        cd -
+        cargo install cargo-ndk --locked
+        cargo install uniffi-bindgen --version 0.28.3 --locked
 
-        echo "$CLANG_BIN" >> $GITHUB_PATH
-
+    - name: Build Rust core for arm64-v8a via cargo-ndk
+      run: |
         cd rust-core
-        cargo build --release --target aarch64-linux-android
+        export ANDROID_NDK_HOME="${ANDROID_SDK_ROOT}/ndk/26.1.10909125"
+        cargo ndk --target aarch64-linux-android --platform 26 build --release
 
         mkdir -p ../android-app/app/src/main/jniLibs/arm64-v8a
         cp target/aarch64-linux-android/release/librust_archive_core.so ../android-app/app/src/main/jniLibs/arm64-v8a/
