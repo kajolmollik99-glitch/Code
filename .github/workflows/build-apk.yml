@@ -52,15 +52,25 @@ jobs:
         toolchain: ${{ env.RUST_TOOLCHAIN }}
         targets: aarch64-linux-android
 
-    - name: Install cargo-ndk
+    - name: Build Rust core for arm64-v8a via NDK Clang
       run: |
-        cargo install cargo-ndk --locked
-
-    - name: Build Rust core for arm64-v8a via cargo-ndk
-      run: |
-        cd rust-core
         export ANDROID_NDK_HOME="${ANDROID_SDK_ROOT}/ndk/26.1.10909125"
-        cargo ndk --target aarch64-linux-android --platform 26 build --release
+        export CLANG_BIN="${ANDROID_NDK_HOME}/toolchains/llvm/prebuilt/linux-x86_64/bin"
+
+        export CC_aarch64_linux_android="${CLANG_BIN}/aarch64-linux-android26-clang"
+        export AR_aarch64_linux_android="${CLANG_BIN}/llvm-ar"
+        export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="${CLANG_BIN}/aarch64-linux-android26-clang"
+
+        # Create un-versioned symlinks for cc-rs compatibility (zstd-sys)
+        cd "$CLANG_BIN"
+        ln -sf aarch64-linux-android26-clang aarch64-linux-android-clang
+        ln -sf aarch64-linux-android26-clang++ aarch64-linux-android-clang++
+        cd -
+
+        echo "$CLANG_BIN" >> $GITHUB_PATH
+
+        cd rust-core
+        cargo build --release --target aarch64-linux-android
 
         mkdir -p ../android-app/app/src/main/jniLibs/arm64-v8a
         find target -name "librust_archive_core.so" -exec cp {} ../android-app/app/src/main/jniLibs/arm64-v8a/ \;
