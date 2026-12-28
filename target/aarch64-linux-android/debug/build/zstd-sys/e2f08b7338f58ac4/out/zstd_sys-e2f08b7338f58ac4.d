@@ -1,0 +1,7 @@
+/data/user/0/com.oc.ide/files/OpenCode/target/aarch64-linux-android/debug/build/zstd-sys/e2f08b7338f58ac4/out/zstd_sys-e2f08b7338f58ac4.d: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.1+zstd.1.6.0/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.1+zstd.1.6.0/src/bindings_zstd.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.1+zstd.1.6.0/src/bindings_zdict.rs
+
+/data/user/0/com.oc.ide/files/OpenCode/target/aarch64-linux-android/debug/build/zstd-sys/e2f08b7338f58ac4/out/libzstd_sys-e2f08b7338f58ac4.rmeta: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.1+zstd.1.6.0/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.1+zstd.1.6.0/src/bindings_zstd.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.1+zstd.1.6.0/src/bindings_zdict.rs
+
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.1+zstd.1.6.0/src/lib.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.1+zstd.1.6.0/src/bindings_zstd.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.1+zstd.1.6.0/src/bindings_zdict.rs:

@@ -1,0 +1,8 @@
+/data/user/0/com.oc.ide/files/OpenCode/target/aarch64-linux-android/debug/build/time-core/de824f3e29301fcb/out/time_core-de824f3e29301fcb.d: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/hint.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/unit.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/util.rs
+
+/data/user/0/com.oc.ide/files/OpenCode/target/aarch64-linux-android/debug/build/time-core/de824f3e29301fcb/out/libtime_core-de824f3e29301fcb.rmeta: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/hint.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/unit.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/util.rs
+
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/lib.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/hint.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/unit.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.9/src/util.rs:

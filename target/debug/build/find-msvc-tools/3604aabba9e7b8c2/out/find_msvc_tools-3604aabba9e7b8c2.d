@@ -1,0 +1,9 @@
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/find-msvc-tools/3604aabba9e7b8c2/out/find_msvc_tools-3604aabba9e7b8c2.d: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/find_tools.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/tool.rs
+
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/find-msvc-tools/3604aabba9e7b8c2/out/libfind_msvc_tools-3604aabba9e7b8c2.rlib: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/find_tools.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/tool.rs
+
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/find-msvc-tools/3604aabba9e7b8c2/out/libfind_msvc_tools-3604aabba9e7b8c2.rmeta: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/find_tools.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/tool.rs
+
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/lib.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/find_tools.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/find-msvc-tools-0.1.18/src/tool.rs:

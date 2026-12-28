@@ -7,8 +7,12 @@ edition = "2021"
 name = "rust_archive_core"
 crate-type = ["cdylib", "rlib"]
 
+[[bin]]
+name = "uniffi-binder"
+path = "src/bin/uniffi_binder.rs"
+
 [dependencies]
-uniffi = "0.28.3"
+uniffi = { version = "0.28.3", features = ["cli"] }
 zip = { version = "0.6.6", default-features = false, features = ["aes-crypto", "bzip2", "deflate", "time"] }
 tar = "0.4.40"
 flate2 = "1.0.28"
