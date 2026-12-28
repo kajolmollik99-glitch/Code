@@ -48,22 +48,16 @@ jobs:
         toolchain: ${{ env.RUST_TOOLCHAIN }}
         targets: aarch64-linux-android
 
-    - name: Build Rust core for arm64-v8a directly via NDK clang
+    - name: Install prebuilt cargo-ndk & uniffi-bindgen via cargo-binstall
       run: |
-        export ANDROID_NDK_HOME="${ANDROID_SDK_ROOT}/ndk/26.1.10909125"
-        export TOOLCHAIN="${ANDROID_NDK_HOME}/toolchains/llvm/prebuilt/linux-x86_64"
-        export TARGET_PREFIX="${TOOLCHAIN}/bin/aarch64-linux-android26-"
-        
-        echo "CC_aarch64_linux_android=${TARGET_PREFIX}clang" >> $GITHUB_ENV
-        echo "AR_aarch64_linux_android=${TARGET_PREFIX}ar" >> $GITHUB_ENV
-        echo "CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER=${TARGET_PREFIX}clang" >> $GITHUB_ENV
+        curl -L --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/cargo-bins/cargo-binstall/main/install-from-rinstall.sh | bash
+        cargo binstall -y cargo-ndk uniffi-bindgen --version ${{ env.UNIFFI_VERSION }} || cargo install cargo-ndk --locked
 
+    - name: Build Rust core for arm64-v8a via cargo-ndk
+      run: |
         cd rust-core
-        cargo build --target aarch64-linux-android --release
-
-    - name: Install uniffi-bindgen
-      run: |
-        cargo install uniffi-bindgen --version ${{ env.UNIFFI_VERSION }} --locked
+        export ANDROID_NDK_HOME="${ANDROID_SDK_ROOT}/ndk/26.1.10909125"
+        cargo ndk -t arm64-v8a -p 26 build --release
 
     - name: Generate UniFFI Kotlin bindings
       run: |
