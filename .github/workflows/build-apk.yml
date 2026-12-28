@@ -51,13 +51,13 @@ jobs:
     - name: Install prebuilt cargo-ndk & uniffi-bindgen via cargo-binstall
       run: |
         curl -L --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/cargo-bins/cargo-binstall/main/install-from-rinstall.sh | bash
-        cargo binstall -y cargo-ndk uniffi-bindgen --version ${{ env.UNIFFI_VERSION }} || cargo install cargo-ndk --locked
+        cargo binstall -y cargo-ndk uniffi-bindgen --version ${{ env.UNIFFI_VERSION }} || cargo install cargo-ndk uniffi-bindgen --locked
 
     - name: Build Rust core for arm64-v8a via cargo-ndk
       run: |
         cd rust-core
         export ANDROID_NDK_HOME="${ANDROID_SDK_ROOT}/ndk/26.1.10909125"
-        cargo ndk -t arm64-v8a -p 26 build --release
+        cargo ndk --target aarch64-linux-android --platform 26 build --release
 
     - name: Generate UniFFI Kotlin bindings
       run: |
