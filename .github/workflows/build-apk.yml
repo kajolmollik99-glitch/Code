@@ -10,7 +10,6 @@ on:
 env:
   RUST_TOOLCHAIN: stable
   UNIFFI_VERSION: 0.28.3
-  CARGO_NDK_VERSION: 3.5.0
   AGP_VERSION: 8.2.2
   KOTLIN_VERSION: 1.9.22
   GRADLE_VERSION: 8.5
@@ -29,15 +28,10 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
 
-    - name: Install Android SDK & Build Essentials
+    - name: Install Android SDK & NDK
       uses: android-actions/setup-android@v3
       with:
         packages: 'platforms;android-35 build-tools;35.0.0 platform-tools ndk;26.1.10909125'
-
-    - name: Install System Dependencies
-      run: |
-        sudo apt-get update
-        sudo apt-get install -y pkg-config libssl-dev
 
     - name: Install Gradle
       run: |
@@ -54,16 +48,22 @@ jobs:
         toolchain: ${{ env.RUST_TOOLCHAIN }}
         targets: aarch64-linux-android
 
-    - name: Install cargo-ndk & uniffi-bindgen
+    - name: Build Rust core for arm64-v8a directly via NDK clang
       run: |
-        cargo install cargo-ndk --version ${{ env.CARGO_NDK_VERSION }}
-        cargo install uniffi-bindgen --version ${{ env.UNIFFI_VERSION }} --locked
-
-    - name: Build Rust core for arm64-v8a (API 26)
-      run: |
-        cd rust-core
         export ANDROID_NDK_HOME="${ANDROID_SDK_ROOT}/ndk/26.1.10909125"
-        cargo ndk -t arm64-v8a -p 26 build --release
+        export TOOLCHAIN="${ANDROID_NDK_HOME}/toolchains/llvm/prebuilt/linux-x86_64"
+        export TARGET_PREFIX="${TOOLCHAIN}/bin/aarch64-linux-android26-"
+        
+        echo "CC_aarch64_linux_android=${TARGET_PREFIX}clang" >> $GITHUB_ENV
+        echo "AR_aarch64_linux_android=${TARGET_PREFIX}ar" >> $GITHUB_ENV
+        echo "CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER=${TARGET_PREFIX}clang" >> $GITHUB_ENV
+
+        cd rust-core
+        cargo build --target aarch64-linux-android --release
+
+    - name: Install uniffi-bindgen
+      run: |
+        cargo install uniffi-bindgen --version ${{ env.UNIFFI_VERSION }} --locked
 
     - name: Generate UniFFI Kotlin bindings
       run: |
