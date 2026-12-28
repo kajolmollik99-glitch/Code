@@ -47,14 +47,13 @@ jobs:
         toolchain: ${{ env.RUST_TOOLCHAIN }}
         targets: aarch64-linux-android
 
-    - name: Build Rust core for arm64-v8a via NDK Clang
+    - name: Build Rust core for arm64-v8a via NDK Toolchain
       run: |
         export ANDROID_NDK_HOME="${ANDROID_SDK_ROOT}/ndk/26.1.10909125"
         export CLANG_BIN="${ANDROID_NDK_HOME}/toolchains/llvm/prebuilt/linux-x86_64/bin"
         
-        echo "CC_aarch64_linux_android=${CLANG_BIN}/aarch64-linux-android26-clang" >> $GITHUB_ENV
-        echo "AR_aarch64_linux_android=${CLANG_BIN}/llvm-ar" >> $GITHUB_ENV
-        echo "CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER=${CLANG_BIN}/aarch64-linux-android26-clang" >> $GITHUB_ENV
+        # Add NDK bin to PATH so cargo/cc-rs finds aarch64-linux-android26-clang and llvm-ar automatically
+        echo "$CLANG_BIN" >> $GITHUB_PATH
 
         cd rust-core
         cargo build --release --target aarch64-linux-android
