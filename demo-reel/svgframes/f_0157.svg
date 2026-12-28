@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <filter id="blur1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="110"/></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="noiseF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.08 0"/></filter>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff2e93"/></linearGradient>
+    <linearGradient id="gradV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="0.6" stop-color="#7c3aed"/><stop offset="1" stop-color="#ff2e93"/></linearGradient>
+    <linearGradient id="bannerG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2e93"/><stop offset="1" stop-color="#ff7a00"/></linearGradient>
+    <radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset="0.35" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.65"/></radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="#080814"/>
+    <g filter="url(#blur1)">
+      <circle cx="200" cy="300" r="450" fill="#ff2e93" transform="translate(-119.99965756652615 -86.6952956192553) translate(200 300) scale(1.0745512888502242) translate(-200 -300)"/>
+      <circle cx="880" cy="950" r="450" fill="#00e5ff" transform="translate(-70.25730729112334 0.1911183499784194) translate(880 950) scale(1.1037474138047576) translate(-880 -950)"/>
+      <circle cx="340" cy="1670" r="400" fill="#7c3aed" transform="translate(45.59874043705208 81.92600979546445)"/>
+    </g>
+    <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"><line x1="-69" y1="0" x2="-69" y2="1920"/><line x1="21" y1="0" x2="21" y2="1920"/><line x1="111" y1="0" x2="111" y2="1920"/><line x1="201" y1="0" x2="201" y2="1920"/><line x1="291" y1="0" x2="291" y2="1920"/><line x1="381" y1="0" x2="381" y2="1920"/><line x1="471" y1="0" x2="471" y2="1920"/><line x1="561" y1="0" x2="561" y2="1920"/><line x1="651" y1="0" x2="651" y2="1920"/><line x1="741" y1="0" x2="741" y2="1920"/><line x1="831" y1="0" x2="831" y2="1920"/><line x1="921" y1="0" x2="921" y2="1920"/><line x1="1011" y1="0" x2="1011" y2="1920"/><line x1="0" y1="-77.33333333333337" x2="1080" y2="-77.33333333333337"/><line x1="0" y1="12.666666666666629" x2="1080" y2="12.666666666666629"/><line x1="0" y1="102.66666666666663" x2="1080" y2="102.66666666666663"/><line x1="0" y1="192.66666666666663" x2="1080" y2="192.66666666666663"/><line x1="0" y1="282.66666666666663" x2="1080" y2="282.66666666666663"/><line x1="0" y1="372.66666666666663" x2="1080" y2="372.66666666666663"/><line x1="0" y1="462.66666666666663" x2="1080" y2="462.66666666666663"/><line x1="0" y1="552.6666666666666" x2="1080" y2="552.6666666666666"/><line x1="0" y1="642.6666666666666" x2="1080" y2="642.6666666666666"/><line x1="0" y1="732.6666666666666" x2="1080" y2="732.6666666666666"/><line x1="0" y1="822.6666666666666" x2="1080" y2="822.6666666666666"/><line x1="0" y1="912.6666666666666" x2="1080" y2="912.6666666666666"/><line x1="0" y1="1002.6666666666666" x2="1080" y2="1002.6666666666666"/><line x1="0" y1="1092.6666666666665" x2="1080" y2="1092.6666666666665"/><line x1="0" y1="1182.6666666666665" x2="1080" y2="1182.6666666666665"/><line x1="0" y1="1272.6666666666665" x2="1080" y2="1272.6666666666665"/><line x1="0" y1="1362.6666666666665" x2="1080" y2="1362.6666666666665"/><line x1="0" y1="1452.6666666666665" x2="1080" y2="1452.6666666666665"/><line x1="0" y1="1542.6666666666665" x2="1080" y2="1542.6666666666665"/><line x1="0" y1="1632.6666666666665" x2="1080" y2="1632.6666666666665"/><line x1="0" y1="1722.6666666666665" x2="1080" y2="1722.6666666666665"/><line x1="0" y1="1812.6666666666665" x2="1080" y2="1812.6666666666665"/><line x1="0" y1="1902.6666666666665" x2="1080" y2="1902.6666666666665"/></g>
+    <rect width="1080" height="1920" fill="url(#vig)"/>
+    <rect x="0" y="0" width="376.8" height="16" fill="url(#grad)" rx="8"/>
+    <g font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" font-size="34" fill="#fff" opacity="0.9">
+      <rect x="60" y="50" width="190" height="70" rx="35" fill="#fff" fill-opacity="0.14" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>
+      <text x="155" y="88" text-anchor="middle" dominant-baseline="central" letter-spacing="2">REELS</text>
+      <rect x="860" y="50" width="160" height="70" rx="35" fill="#fff" fill-opacity="0.14" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>
+      <text x="940" y="88" text-anchor="middle" dominant-baseline="central">0:05</text>
+    </g>
+  <g><g transform="scale(1.0005) translate(-0.276923076923028 -0.4923076923076053)"><g transform="translate(3.545422677343595 -4.408416510152165)">
+      <text x="540" y="430" font-size="46" fill="#00e5ff" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" letter-spacing="8">WORKFLOW</text>
+      <g transform="translate(-634.21512971538 0) skewX(6.431813674629666)"><text x="540" y="700" font-size="190" fill="none" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" stroke="#ffffff" stroke-width="6">BUILD</text></g>
+      <g transform="translate(829.9999999999998 0)"><text x="540" y="920" font-size="190" fill="url(#grad)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" >ONCE</text></g>
+      <g opacity="0"><text x="540" y="1160" font-size="54" fill="#ffe9f6" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" >auto-generate reels daily</text></g>
+      <g transform="translate(540 1350) rotate(-3) scale(2.220446049250313e-16) translate(-540 -1350)">
+        <rect x="200" y="1300" width="680" height="100" rx="24" fill="url(#bannerG)"/>
+        <text x="540" y="1350" font-size="56" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" >ZERO EDITING SKILL</text>
+      </g>
+    </g></g></g>
+</svg>

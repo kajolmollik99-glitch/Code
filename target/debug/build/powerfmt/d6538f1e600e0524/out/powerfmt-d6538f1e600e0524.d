@@ -1,0 +1,9 @@
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/powerfmt/d6538f1e600e0524/out/powerfmt-d6538f1e600e0524.d: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/buf.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/ext.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/smart_display.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/smart_display_impls.rs
+
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/powerfmt/d6538f1e600e0524/out/libpowerfmt-d6538f1e600e0524.rmeta: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/buf.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/ext.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/smart_display.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/smart_display_impls.rs
+
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/lib.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/buf.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/ext.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/smart_display.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/powerfmt-0.2.1/src/smart_display_impls.rs:

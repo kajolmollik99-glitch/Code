@@ -1,0 +1,10 @@
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/autocfg/5562e6a31f9451a0/out/autocfg-5562e6a31f9451a0.d: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/error.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/rustc.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/version.rs
+
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/autocfg/5562e6a31f9451a0/out/libautocfg-5562e6a31f9451a0.rlib: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/error.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/rustc.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/version.rs
+
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/autocfg/5562e6a31f9451a0/out/libautocfg-5562e6a31f9451a0.rmeta: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/error.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/rustc.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/version.rs
+
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/lib.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/error.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/rustc.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.2/src/version.rs:

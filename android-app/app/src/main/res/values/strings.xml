@@ -1,0 +1,24 @@
+resources>
+    <string name="app_name">Archive Manager</string>
+    <string name="archive_extract_here">Extract Here</string>
+    <string name="archive_extract_to_folder">Extract to "%s"</string>
+    <string name="archive_test">Test Archive</string>
+    <string name="archive_add_to">Add to Archive</string>
+    <string name="archive_checksums">Checksums</string>
+    <string name="archive_info">Archive Info</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="skip">Skip</string>
+    <string name="overwrite_all">Overwrite All</string>
+    <string name="password">Password</string>
+    <string name="encrypt_filenames">Encrypt filenames</string>
+    <string name="delete_source_after">Delete source after archiving</string>
+    <string name="generate_recovery">Generate recovery sidecar (.rev)</string>
+    <string name="solid_mode">Solid mode (.7z)</string>
+    <string name="split_volume">Split volume size (MB)</string>
+    <string name="keep_broken">Keep broken files</string>
+    <string name="compression_level">Compression level</string>
+    <string name="permission_rationale">Storage access is required to open archives and extract files.</string>
+    <string name="not_granted">Storage permission not granted</string>
+    <string name="grant_storage">Grant Storage Access</string>
+</resources>

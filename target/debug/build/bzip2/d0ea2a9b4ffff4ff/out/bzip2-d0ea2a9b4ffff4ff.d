@@ -1,0 +1,9 @@
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/bzip2/d0ea2a9b4ffff4ff/out/bzip2-d0ea2a9b4ffff4ff.d: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/mem.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/bufread.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/read.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/write.rs
+
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/bzip2/d0ea2a9b4ffff4ff/out/libbzip2-d0ea2a9b4ffff4ff.rmeta: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/mem.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/bufread.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/read.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/write.rs
+
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/lib.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/mem.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/bufread.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/read.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bzip2-0.4.4/src/write.rs:

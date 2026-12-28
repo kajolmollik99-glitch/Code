@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <filter id="blur1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="110"/></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="noiseF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.08 0"/></filter>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff2e93"/></linearGradient>
+    <linearGradient id="gradV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="0.6" stop-color="#7c3aed"/><stop offset="1" stop-color="#ff2e93"/></linearGradient>
+    <linearGradient id="bannerG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2e93"/><stop offset="1" stop-color="#ff7a00"/></linearGradient>
+    <radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset="0.35" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.65"/></radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="#080814"/>
+    <g filter="url(#blur1)">
+      <circle cx="200" cy="300" r="450" fill="#ff2e93" transform="translate(-111.63565472660358 -39.495453855187066) translate(200 300) scale(1.0539573673375988) translate(-200 -300)"/>
+      <circle cx="880" cy="950" r="450" fill="#00e5ff" transform="translate(-139.98378057970407 85.81598766712294) translate(880 950) scale(1.109880169440219) translate(-880 -950)"/>
+      <circle cx="340" cy="1670" r="400" fill="#7c3aed" transform="translate(98.76746787761806 89.87060602189109)"/>
+    </g>
+    <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"><line x1="-18" y1="0" x2="-18" y2="1920"/><line x1="72" y1="0" x2="72" y2="1920"/><line x1="162" y1="0" x2="162" y2="1920"/><line x1="252" y1="0" x2="252" y2="1920"/><line x1="342" y1="0" x2="342" y2="1920"/><line x1="432" y1="0" x2="432" y2="1920"/><line x1="522" y1="0" x2="522" y2="1920"/><line x1="612" y1="0" x2="612" y2="1920"/><line x1="702" y1="0" x2="702" y2="1920"/><line x1="792" y1="0" x2="792" y2="1920"/><line x1="882" y1="0" x2="882" y2="1920"/><line x1="972" y1="0" x2="972" y2="1920"/><line x1="1062" y1="0" x2="1062" y2="1920"/><line x1="0" y1="-58" x2="1080" y2="-58"/><line x1="0" y1="32" x2="1080" y2="32"/><line x1="0" y1="122" x2="1080" y2="122"/><line x1="0" y1="212" x2="1080" y2="212"/><line x1="0" y1="302" x2="1080" y2="302"/><line x1="0" y1="392" x2="1080" y2="392"/><line x1="0" y1="482" x2="1080" y2="482"/><line x1="0" y1="572" x2="1080" y2="572"/><line x1="0" y1="662" x2="1080" y2="662"/><line x1="0" y1="752" x2="1080" y2="752"/><line x1="0" y1="842" x2="1080" y2="842"/><line x1="0" y1="932" x2="1080" y2="932"/><line x1="0" y1="1022" x2="1080" y2="1022"/><line x1="0" y1="1112" x2="1080" y2="1112"/><line x1="0" y1="1202" x2="1080" y2="1202"/><line x1="0" y1="1292" x2="1080" y2="1292"/><line x1="0" y1="1382" x2="1080" y2="1382"/><line x1="0" y1="1472" x2="1080" y2="1472"/><line x1="0" y1="1562" x2="1080" y2="1562"/><line x1="0" y1="1652" x2="1080" y2="1652"/><line x1="0" y1="1742" x2="1080" y2="1742"/><line x1="0" y1="1832" x2="1080" y2="1832"/></g>
+    <rect width="1080" height="1920" fill="url(#vig)"/>
+    <rect x="0" y="0" width="849.6" height="16" fill="url(#grad)" rx="8"/>
+    <g font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" font-size="34" fill="#fff" opacity="0.9">
+      <rect x="60" y="50" width="190" height="70" rx="35" fill="#fff" fill-opacity="0.14" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>
+      <text x="155" y="88" text-anchor="middle" dominant-baseline="central" letter-spacing="2">REELS</text>
+      <rect x="860" y="50" width="160" height="70" rx="35" fill="#fff" fill-opacity="0.14" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>
+      <text x="940" y="88" text-anchor="middle" dominant-baseline="central">0:11</text>
+    </g>
+  <g><g transform="translate(1.384576998102128 -0.3254815596961995)">
+      <text x="540" y="450" font-size="46" fill="#00e5ff" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" letter-spacing="8">ONE COMMAND</text>
+      <g transform="translate(-6.839197621666244 0)"><text x="540" y="760" font-size="230" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" >MAKE</text></g>
+      <g transform="translate(53.160802378333756 0)"><text x="540" y="1010" font-size="230" fill="url(#grad)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" >REELS</text></g>
+      <g transform="translate(540 1300) scale(2.220446049250313e-16) translate(-540 -1300)">
+        <rect x="200" y="1250" width="680" height="100" rx="24" fill="url(#bannerG)"/>
+        <text x="540" y="1300" font-size="56" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" >15s · 9:16 · 1080p</text>
+      </g>
+    </g></g>
+</svg>

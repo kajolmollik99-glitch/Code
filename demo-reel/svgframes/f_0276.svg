@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <filter id="blur1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="110"/></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="noiseF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.08 0"/></filter>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff2e93"/></linearGradient>
+    <linearGradient id="gradV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="0.6" stop-color="#7c3aed"/><stop offset="1" stop-color="#ff2e93"/></linearGradient>
+    <linearGradient id="bannerG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2e93"/><stop offset="1" stop-color="#ff7a00"/></linearGradient>
+    <radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset="0.35" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.65"/></radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="#080814"/>
+    <g filter="url(#blur1)">
+      <circle cx="200" cy="300" r="450" fill="#ff2e93" transform="translate(109.27420405748765 98.77297516553081) translate(200 300) scale(0.9145166687713157) translate(-200 -300)"/>
+      <circle cx="880" cy="950" r="450" fill="#00e5ff" transform="translate(66.37893848150085 -82.94721259165524) translate(880 950) scale(0.9078506209396151) translate(-880 -950)"/>
+      <circle cx="340" cy="1670" r="400" fill="#7c3aed" transform="translate(-99.22691027578863 -59.0445854296432)"/>
+    </g>
+    <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"><line x1="-72.00000000000011" y1="0" x2="-72.00000000000011" y2="1920"/><line x1="17.999999999999886" y1="0" x2="17.999999999999886" y2="1920"/><line x1="107.99999999999989" y1="0" x2="107.99999999999989" y2="1920"/><line x1="197.9999999999999" y1="0" x2="197.9999999999999" y2="1920"/><line x1="287.9999999999999" y1="0" x2="287.9999999999999" y2="1920"/><line x1="377.9999999999999" y1="0" x2="377.9999999999999" y2="1920"/><line x1="467.9999999999999" y1="0" x2="467.9999999999999" y2="1920"/><line x1="557.9999999999999" y1="0" x2="557.9999999999999" y2="1920"/><line x1="647.9999999999999" y1="0" x2="647.9999999999999" y2="1920"/><line x1="737.9999999999999" y1="0" x2="737.9999999999999" y2="1920"/><line x1="827.9999999999999" y1="0" x2="827.9999999999999" y2="1920"/><line x1="917.9999999999999" y1="0" x2="917.9999999999999" y2="1920"/><line x1="1007.9999999999999" y1="0" x2="1007.9999999999999" y2="1920"/><line x1="0" y1="-62" x2="1080" y2="-62"/><line x1="0" y1="28" x2="1080" y2="28"/><line x1="0" y1="118" x2="1080" y2="118"/><line x1="0" y1="208" x2="1080" y2="208"/><line x1="0" y1="298" x2="1080" y2="298"/><line x1="0" y1="388" x2="1080" y2="388"/><line x1="0" y1="478" x2="1080" y2="478"/><line x1="0" y1="568" x2="1080" y2="568"/><line x1="0" y1="658" x2="1080" y2="658"/><line x1="0" y1="748" x2="1080" y2="748"/><line x1="0" y1="838" x2="1080" y2="838"/><line x1="0" y1="928" x2="1080" y2="928"/><line x1="0" y1="1018" x2="1080" y2="1018"/><line x1="0" y1="1108" x2="1080" y2="1108"/><line x1="0" y1="1198" x2="1080" y2="1198"/><line x1="0" y1="1288" x2="1080" y2="1288"/><line x1="0" y1="1378" x2="1080" y2="1378"/><line x1="0" y1="1468" x2="1080" y2="1468"/><line x1="0" y1="1558" x2="1080" y2="1558"/><line x1="0" y1="1648" x2="1080" y2="1648"/><line x1="0" y1="1738" x2="1080" y2="1738"/><line x1="0" y1="1828" x2="1080" y2="1828"/><line x1="0" y1="1918" x2="1080" y2="1918"/></g>
+    <rect width="1080" height="1920" fill="url(#vig)"/>
+    <rect x="0" y="0" width="662.4" height="16" fill="url(#grad)" rx="8"/>
+    <g font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" font-size="34" fill="#fff" opacity="0.9">
+      <rect x="60" y="50" width="190" height="70" rx="35" fill="#fff" fill-opacity="0.14" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>
+      <text x="155" y="88" text-anchor="middle" dominant-baseline="central" letter-spacing="2">REELS</text>
+      <rect x="860" y="50" width="160" height="70" rx="35" fill="#fff" fill-opacity="0.14" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>
+      <text x="940" y="88" text-anchor="middle" dominant-baseline="central">0:09</text>
+    </g>
+  <g><g transform="translate(-4.9384887815394904 1.400833940715529)">
+      <text x="540" y="430" font-size="46" fill="#00e5ff" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" letter-spacing="8">THE RESULT</text>
+      <g transform="translate(540 660) scale(1) translate(-540 -660)">
+        <text x="540" y="660" font-size="190" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" >NEXT</text>
+        <text x="540" y="890" font-size="190" fill="url(#grad)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" >LEVEL</text>
+      </g>
+      <rect x="140" y="1159.2384" width="132.8" height="70.76159999999999" rx="24" fill="url(#gradV)" filter="url(#glow)"/><rect x="306.8" y="1131.2160000000001" width="132.8" height="98.78399999999996" rx="24" fill="url(#gradV)" filter="url(#glow)"/><rect x="473.6" y="1135.7184000000002" width="132.8" height="94.28159999999988" rx="24" fill="url(#gradV)" filter="url(#glow)"/><rect x="640.4000000000001" y="1224" width="132.8" height="6" rx="24" fill="url(#gradV)" filter="url(#glow)"/><rect x="807.2" y="1224" width="132.8" height="6" rx="24" fill="url(#gradV)" filter="url(#glow)"/>
+      <text x="540" y="1500" font-size="150" fill="url(#grad)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" letter-spacing="-5">59,343</text>
+    </g></g>
+</svg>

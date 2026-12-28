@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <filter id="blur1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="110"/></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="noiseF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.08 0"/></filter>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff2e93"/></linearGradient>
+    <linearGradient id="gradV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="0.6" stop-color="#7c3aed"/><stop offset="1" stop-color="#ff2e93"/></linearGradient>
+    <linearGradient id="bannerG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2e93"/><stop offset="1" stop-color="#ff7a00"/></linearGradient>
+    <radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset="0.35" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.65"/></radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="#080814"/>
+    <g filter="url(#blur1)">
+      <circle cx="200" cy="300" r="450" fill="#ff2e93" transform="translate(84.39353030404924 82.15530189137147) translate(200 300) scale(1.1354477452217873) translate(-200 -300)"/>
+      <circle cx="880" cy="950" r="450" fill="#00e5ff" transform="translate(107.67679210719533 59.62561654124841) translate(880 950) scale(1.0694762173479126) translate(-880 -950)"/>
+      <circle cx="340" cy="1670" r="400" fill="#7c3aed" transform="translate(92.77206203019036 -84.1801127508665)"/>
+    </g>
+    <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"><line x1="-12" y1="0" x2="-12" y2="1920"/><line x1="78" y1="0" x2="78" y2="1920"/><line x1="168" y1="0" x2="168" y2="1920"/><line x1="258" y1="0" x2="258" y2="1920"/><line x1="348" y1="0" x2="348" y2="1920"/><line x1="438" y1="0" x2="438" y2="1920"/><line x1="528" y1="0" x2="528" y2="1920"/><line x1="618" y1="0" x2="618" y2="1920"/><line x1="708" y1="0" x2="708" y2="1920"/><line x1="798" y1="0" x2="798" y2="1920"/><line x1="888" y1="0" x2="888" y2="1920"/><line x1="978" y1="0" x2="978" y2="1920"/><line x1="1068" y1="0" x2="1068" y2="1920"/><line x1="0" y1="-58.66666666666666" x2="1080" y2="-58.66666666666666"/><line x1="0" y1="31.333333333333343" x2="1080" y2="31.333333333333343"/><line x1="0" y1="121.33333333333334" x2="1080" y2="121.33333333333334"/><line x1="0" y1="211.33333333333334" x2="1080" y2="211.33333333333334"/><line x1="0" y1="301.33333333333337" x2="1080" y2="301.33333333333337"/><line x1="0" y1="391.33333333333337" x2="1080" y2="391.33333333333337"/><line x1="0" y1="481.33333333333337" x2="1080" y2="481.33333333333337"/><line x1="0" y1="571.3333333333334" x2="1080" y2="571.3333333333334"/><line x1="0" y1="661.3333333333334" x2="1080" y2="661.3333333333334"/><line x1="0" y1="751.3333333333334" x2="1080" y2="751.3333333333334"/><line x1="0" y1="841.3333333333334" x2="1080" y2="841.3333333333334"/><line x1="0" y1="931.3333333333334" x2="1080" y2="931.3333333333334"/><line x1="0" y1="1021.3333333333334" x2="1080" y2="1021.3333333333334"/><line x1="0" y1="1111.3333333333335" x2="1080" y2="1111.3333333333335"/><line x1="0" y1="1201.3333333333335" x2="1080" y2="1201.3333333333335"/><line x1="0" y1="1291.3333333333335" x2="1080" y2="1291.3333333333335"/><line x1="0" y1="1381.3333333333335" x2="1080" y2="1381.3333333333335"/><line x1="0" y1="1471.3333333333335" x2="1080" y2="1471.3333333333335"/><line x1="0" y1="1561.3333333333335" x2="1080" y2="1561.3333333333335"/><line x1="0" y1="1651.3333333333335" x2="1080" y2="1651.3333333333335"/><line x1="0" y1="1741.3333333333335" x2="1080" y2="1741.3333333333335"/><line x1="0" y1="1831.3333333333335" x2="1080" y2="1831.3333333333335"/></g>
+    <rect width="1080" height="1920" fill="url(#vig)"/>
+    <rect x="0" y="0" width="62.400000000000006" height="16" fill="url(#grad)" rx="8"/>
+    <g font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" font-size="34" fill="#fff" opacity="0.9">
+      <rect x="60" y="50" width="190" height="70" rx="35" fill="#fff" fill-opacity="0.14" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>
+      <text x="155" y="88" text-anchor="middle" dominant-baseline="central" letter-spacing="2">REELS</text>
+      <rect x="860" y="50" width="160" height="70" rx="35" fill="#fff" fill-opacity="0.14" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>
+      <text x="940" y="88" text-anchor="middle" dominant-baseline="central">0:00</text>
+    </g>
+  <g><g transform="translate(540 960) rotate(0) scale(1.0000174867762264) translate(-540 -960)"><g transform="translate(-3.1751177650876343 3.6619667976920027)">
+      <text x="540" y="430" font-size="46" fill="#00e5ff" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" letter-spacing="8">POV: YOU WANT VIRAL</text>
+      <g transform="translate(540 720) scale(1) translate(-540 -720)"><text x="540" y="720" font-size="230" fill="url(#grad)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" >STOP</text></g>
+      <g transform="translate(540 990) scale(1.075945506088503) translate(100 0) translate(-540 -990)"><text x="540" y="990" font-size="230" fill="none" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" stroke="#ffffff" stroke-width="6">SCROLL</text></g>
+      <g opacity="0" transform="translate(0 60)"><text x="540" y="1280" font-size="54" fill="#ffe9f6" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Noto Sans, Roboto, sans-serif" font-weight="900" >THIS CHANGES EVERYTHING</text></g>
+    </g></g></g>
+</svg>

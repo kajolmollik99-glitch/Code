@@ -1,0 +1,9 @@
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/xattr/54d0840ec4489857/out/xattr-54d0840ec4489857.d: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/error.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/sys/mod.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/util.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/sys/linux_macos.rs
+
+/data/user/0/com.oc.ide/files/OpenCode/target/debug/build/xattr/54d0840ec4489857/out/libxattr-54d0840ec4489857.rmeta: /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/lib.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/error.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/sys/mod.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/util.rs /data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/sys/linux_macos.rs
+
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/lib.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/error.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/sys/mod.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/util.rs:
+/data/user/0/com.oc.ide/files/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-1.7.0/src/sys/linux_macos.rs:

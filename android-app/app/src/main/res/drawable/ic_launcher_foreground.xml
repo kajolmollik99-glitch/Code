@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Flat, clean archive/stack symbol: a box with a zipper line. -->
+    <group android:pivotX="54" android:pivotY="54">
+        <path
+            android:fillColor="#6750A4"
+            android:pathData="M16,16 h76 v76 h-76 z M22,40 h64 v4 h-64 z M22,52 h64 v4 h-64 z M22,64 h64 v4 h-64 z"/>
+    </group>
+</vector>
